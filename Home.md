@@ -1,4 +1,8 @@
 # Roadmap
+## Repositorios
+* https://github.com/domingolu/portfolio-FrontEnd
+* https://github.com/domingolu/portfolio-BackEnd
+
 Para un desarrollador full stack que quiera hacer un proyecto de portfolio web usando GitHub y Visual Studio Code (VSC), con buenas prácticas y tecnologías actuales, se recomienda seguir estos pasos:
 
 ## Paso a paso para crear un portfolio web full stack
@@ -16,7 +20,7 @@ Para un desarrollador full stack que quiera hacer un proyecto de portfolio web u
    - Implementar control de versiones en Git y alojar en GitHub.
    - Usar Visual Studio Code como editor por su integración con Git y extensiones.
 
-3. **Configuración inicial del proyecto** [wiki](https://github.com/domingolu/portfolio/wiki/Configuraci%C3%B3n-inicial-del-proyecto)
+3. **Configuración inicial del proyecto** [wiki](https://github.com/domingolu/portfolio-FrontEnd/wiki/Configuraci%C3%B3n-inicial-del-proyecto)
    - Crear repositorio en GitHub para el portfolio.
    - Clonar el repositorio localmente usando VSC o terminal.
    - Inicializar proyecto con herramientas modernas como npm/yarn, crear estructura modular clara.
