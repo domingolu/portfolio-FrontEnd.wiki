@@ -5,3 +5,4 @@
 
 * Otro stack recomendado es:
 <img width="509" height="612" alt="stack sugerido según walter" src="https://github.com/user-attachments/assets/d8a4456a-82c3-441b-b30c-56709f9c9844" />
+
