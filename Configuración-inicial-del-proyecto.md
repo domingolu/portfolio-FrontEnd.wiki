@@ -3,14 +3,14 @@
 1. [Example](#example)
 2. [Example2](#example2)
 3. [Third Example](#third-example)
-4. [Herramientas recomendadas](## Herramientas recomendadas)
+4. [Herramientas recomendadas](# Herramientas recomendadas)
 
 
 ## Example
 ## Example2
 ## Third Example
 ## [Fourth Example](http://www.fourthexample.com) 
-## [Herramientas recomendadas]
+## Herramientas recomendadas
 * Stack y enviroment de desarrollo recomendados:
 <img width="821" height="434" alt="herramientas recomendadas" src="https://github.com/user-attachments/assets/bed59f5f-1b44-48b4-8895-c78f8a8127c9" />
 
